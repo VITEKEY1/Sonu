@@ -1,0 +1,6 @@
+{
+  "appId": "com.voidknight.game",
+  "appName": "Void Knight",
+  "webDir": "dist/client",
+  "bundledWebRuntime": false
+}
